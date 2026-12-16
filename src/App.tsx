@@ -87,6 +87,14 @@ const products: Product[] = [
     image: "https://files.manuscdn.com/user_upload_by_module/session_file/310519663365476934/xcMYDOvYMnZGcIEW.png",
     price: 40,
     unit: "מארז"
+  },
+  {
+    id: 13,
+    name: "סמבוסק",
+    description: "סמבוסק טרי – הזמנה לפי משקל",
+    image: "/sambusak.jpg",
+    price: 90,
+    unit: "1 ק״ג"
   }
 ];
 
