@@ -95,6 +95,14 @@ const products: Product[] = [
     image: "/sambusak.jpg",
     price: 90,
     unit: "1 ק״ג"
+  },
+  {
+    id: 14,
+    name: "בראוניז",
+    description: "קופסת בראוניז שוקולדיים עשירים",
+    image: "/brownies.jpg",
+    price: 79,
+    unit: "קופסה"
   }
 ];
 
